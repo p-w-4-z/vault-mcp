@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vault-mcp"
+version = "1.0.0"
+description = "Generic markdown vault MCP server for AI assistants — full-text search, frontmatter queries, wikilinks, tags"
+readme = "README.md"
+license = "AGPL-3.0-or-later"
+requires-python = ">=3.10"
+authors = [
+    { name = "breact", email = "hello@breact.com" },
+]
+keywords = ["mcp", "markdown", "vault", "obsidian", "wiki", "ai", "assistant", "claude", "llm", "knowledge-base"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Text Processing :: Markup :: Markdown",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "mcp>=1.0.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+vault-mcp = "vault_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/breactcom/vault-mcp"
+Repository = "https://github.com/breactcom/vault-mcp"
+Issues = "https://github.com/breactcom/vault-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vault_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

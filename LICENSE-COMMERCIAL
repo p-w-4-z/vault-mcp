@@ -1,0 +1,33 @@
+Commercial License for vault-mcp
+=================================
+
+vault-mcp is dual-licensed:
+
+1. AGPL-3.0 (see LICENSE) — free for open-source projects
+2. Commercial License — for proprietary/closed-source use
+
+The AGPL-3.0 license requires that any software that uses vault-mcp
+(including over a network) must also be released under AGPL-3.0.
+
+If you want to use vault-mcp in proprietary software without releasing
+your source code, you need a commercial license.
+
+Commercial License Terms
+------------------------
+
+A commercial license grants you the right to:
+
+- Use vault-mcp in proprietary/closed-source applications
+- Distribute vault-mcp as part of a commercial product
+- Modify vault-mcp without publishing your changes
+- Use vault-mcp in SaaS products without AGPL obligations
+
+Pricing is based on usage tier. Contact us for details.
+
+Contact
+-------
+
+Email: hello@breact.com
+Web: https://breact.com
+
+Copyright (c) 2026 breact. All rights reserved.
